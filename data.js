@@ -1,0 +1,133 @@
+// ============================================
+// ZAWODY – dane gry (zawody i przedmioty)
+// ============================================
+
+// Każdy zawód ma: id, emoji, nazwa, correctItems (pasujące przedmioty), wrongItems (niepasujące)
+export const professions = [
+  {
+    id: 'kucharz',
+    emoji: '👨‍🍳',
+    name: 'Kucharz',
+    correctItems: [
+      { emoji: '🍳', label: 'Patelnia' },
+      { emoji: '🔪', label: 'Nóż' },
+      { emoji: '🥄', label: 'Łyżka' },
+      { emoji: '🧂', label: 'Sól' },
+      { emoji: '🍲', label: 'Garnek' },
+      { emoji: '👨‍🍳', label: 'Czapka kucharza' },
+    ],
+    wrongItems: [
+      { emoji: '🚒', label: 'Wóz strażacki' },
+      { emoji: '💊', label: 'Tabletka' },
+      { emoji: '⚒️', label: 'Narzędzia' },
+      { emoji: '🔫', label: 'Wąż strażacki' },
+      { emoji: '📐', label: 'Ekierka' },
+      { emoji: '🪖', label: 'Kask budowlany' },
+    ],
+  },
+  {
+    id: 'strazak',
+    emoji: '🧑‍🚒',
+    name: 'Strażak',
+    correctItems: [
+      { emoji: '🚒', label: 'Wóz strażacki' },
+      { emoji: '🪣', label: 'Wiadro' },
+      { emoji: '🧯', label: 'Gaśnica' },
+      { emoji: '🪜', label: 'Drabina' },
+      { emoji: '🛡️', label: 'Tarcza ochronna' },
+      { emoji: '⛑️', label: 'Kask' },
+    ],
+    wrongItems: [
+      { emoji: '🍳', label: 'Patelnia' },
+      { emoji: '💊', label: 'Tabletka' },
+      { emoji: '🔧', label: 'Klucz' },
+      { emoji: '📏', label: 'Linijka' },
+      { emoji: '🥄', label: 'Łyżka' },
+      { emoji: '📚', label: 'Książki' },
+    ],
+  },
+  {
+    id: 'lekarz',
+    emoji: '👩‍⚕️',
+    name: 'Lekarz',
+    correctItems: [
+      { emoji: '💊', label: 'Tabletka' },
+      { emoji: '💉', label: 'Strzykawka' },
+      { emoji: '🩺', label: 'Stetoskop' },
+      { emoji: '🩹', label: 'Plaster' },
+      { emoji: '🏥', label: 'Szpital' },
+      { emoji: '🩻', label: 'Prześwietlenie' },
+    ],
+    wrongItems: [
+      { emoji: '🍳', label: 'Patelnia' },
+      { emoji: '🚒', label: 'Wóz strażacki' },
+      { emoji: '🪛', label: 'Wkrętak' },
+      { emoji: '🧱', label: 'Cegła' },
+      { emoji: '🎸', label: 'Gitara' },
+      { emoji: '🗺️', label: 'Mapa' },
+    ],
+  },
+  {
+    id: 'budowniczy',
+    emoji: '👷',
+    name: 'Budowniczy',
+    correctItems: [
+      { emoji: '🔨', label: 'Młotek' },
+      { emoji: '🔧', label: 'Klucz' },
+      { emoji: '🪚', label: 'Piła' },
+      { emoji: '🧱', label: 'Cegła' },
+      { emoji: '🪖', label: 'Kask budowlany' },
+      { emoji: '📐', label: 'Ekierka' },
+    ],
+    wrongItems: [
+      { emoji: '🩺', label: 'Stetoskop' },
+      { emoji: '🍲', label: 'Garnek' },
+      { emoji: '🚒', label: 'Wóz strażacki' },
+      { emoji: '🎸', label: 'Gitara' },
+      { emoji: '💊', label: 'Tabletka' },
+      { emoji: '🎭', label: 'Maska' },
+    ],
+  },
+  {
+    id: 'nauczyciel',
+    emoji: '🧑‍🏫',
+    name: 'Nauczyciel',
+    correctItems: [
+      { emoji: '📚', label: 'Książki' },
+      { emoji: '✏️', label: 'Ołówek' },
+      { emoji: '📏', label: 'Linijka' },
+      { emoji: '🖊️', label: 'Długopis' },
+      { emoji: '📖', label: 'Zeszyt' },
+      { emoji: '🖥️', label: 'Komputer' },
+    ],
+    wrongItems: [
+      { emoji: '🍳', label: 'Patelnia' },
+      { emoji: '🧯', label: 'Gaśnica' },
+      { emoji: '🔨', label: 'Młotek' },
+      { emoji: '💉', label: 'Strzykawka' },
+      { emoji: '🚒', label: 'Wóz strażacki' },
+      { emoji: '🧂', label: 'Sól' },
+    ],
+  },
+  {
+    id: 'muzyk',
+    emoji: '🎸',
+    name: 'Muzyk',
+    correctItems: [
+      { emoji: '🎸', label: 'Gitara' },
+      { emoji: '🎹', label: 'Pianino' },
+      { emoji: '🥁', label: 'Perkusja' },
+      { emoji: '🎺', label: 'Trąbka' },
+      { emoji: '🎵', label: 'Nuta' },
+      { emoji: '🎤', label: 'Mikrofon' },
+    ],
+    wrongItems: [
+      { emoji: '🔨', label: 'Młotek' },
+      { emoji: '💊', label: 'Tabletka' },
+      { emoji: '🍳', label: 'Patelnia' },
+      { emoji: '🧱', label: 'Cegła' },
+      { emoji: '🩺', label: 'Stetoskop' },
+      { emoji: '🚒', label: 'Wóz strażacki' },
+    ],
+  },
+];

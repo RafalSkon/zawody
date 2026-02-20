@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zawody – Gra dla Dzieci</title>
+  <meta name="description" content="Gra edukacyjna dla dzieci – klikaj w przedmioty pasujące do zawodu!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Ekran startowy -->
+    <div id="screen-start" class="screen active">
+      <div class="start-content">
+        <h1 class="game-title">🌟 Zawody 🌟</h1>
+        <p class="game-subtitle">Kliknij w rzeczy pasujące do zawodu!</p>
+        <div class="professions-preview">
+          <span>👨‍🍳</span><span>🧑‍🚒</span><span>👩‍⚕️</span><span>👷</span>
+        </div>
+        <button id="btn-start" class="btn-main">Graj!</button>
+      </div>
+      <div class="stars-bg" id="stars-bg"></div>
+    </div>
+
+    <!-- Ekran gry -->
+    <div id="screen-game" class="screen">
+      <!-- Górny pasek -->
+      <div id="game-header">
+        <div id="score-display">
+          <span class="score-label">Punkty</span>
+          <span id="score-value">0</span>
+        </div>
+        <div id="profession-box">
+          <div id="profession-emoji">👨‍🍳</div>
+          <div id="profession-name">Kucharz</div>
+        </div>
+        <div id="round-display">
+          <span class="round-label">Runda</span>
+          <span id="round-value">1</span>
+        </div>
+      </div>
+
+      <!-- Pasek postępu -->
+      <div id="progress-bar-container">
+        <div id="progress-bar"></div>
+        <div id="progress-text">0 / 0</div>
+      </div>
+
+      <!-- Siatka przedmiotów -->
+      <div id="items-grid"></div>
+
+      <!-- Overlay sukcesu rundy -->
+      <div id="round-success-overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <div class="overlay-emoji">🎉</div>
+          <div class="overlay-text">Brawo!</div>
+          <div id="confetti-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ekran końcowy -->
+    <div id="screen-end" class="screen">
+      <div class="end-content">
+        <div class="end-emoji">🏆</div>
+        <h2 class="end-title">Super robota!</h2>
+        <p class="end-subtitle">Zdobyłeś/aś</p>
+        <div class="final-score"><span id="final-score-value">0</span> punktów</div>
+        <button id="btn-restart" class="btn-main">Zagraj jeszcze raz!</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
